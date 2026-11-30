@@ -1,1 +1,5 @@
 /workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/MiniLojaPixApplication.java
+/workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/product/Product.java
+/workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/product/ProductController.java
+/workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/product/ProductRepository.java
+/workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/product/ProductSeeder.java

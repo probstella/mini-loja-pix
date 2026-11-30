@@ -1,1 +1,5 @@
+com/minilojapix/mini_loja_pix/product/Product.class
+com/minilojapix/mini_loja_pix/product/ProductController.class
 com/minilojapix/mini_loja_pix/MiniLojaPixApplication.class
+com/minilojapix/mini_loja_pix/product/ProductSeeder.class
+com/minilojapix/mini_loja_pix/product/ProductRepository.class
