@@ -117,3 +117,7 @@ O `out_trade_no` tem o formato `mlp-{id do pedido}-{sufixo aleatório}`, porque 
 - A API foi testada manualmente com `curl`, incluindo os casos de erro (dados inválidos e produto inexistente).
 - O fluxo completo foi testado no navegador: escolha do produto, geração do Pix, cópia do código e histórico de pedidos.
 - Os testes foram feitos no sandbox da Pagsmile, sem dinheiro real.
+
+## Testes
+
+Testes automatizados com JUnit 5 e Mockito, que cobrem a regra de negócio do pedido, a validação dos dados e o cálculo do total. O gateway é simulado nos testes, sem chamar a Pagsmile. Para rodar: `./mvnw test`. Os testes foram escritos com auxílio do Claude e executados por mim.

@@ -1,1 +1,4 @@
 com/minilojapix/mini_loja_pix/MiniLojaPixApplicationTests.class
+com/minilojapix/mini_loja_pix/order/CreateOrderRequestTest.class
+com/minilojapix/mini_loja_pix/order/OrderServiceTest.class
+com/minilojapix/mini_loja_pix/order/CustomerOrderTest.class
