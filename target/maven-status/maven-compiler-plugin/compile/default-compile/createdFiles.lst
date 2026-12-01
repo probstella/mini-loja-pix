@@ -3,6 +3,7 @@ com/minilojapix/mini_loja_pix/product/ProductController.class
 com/minilojapix/mini_loja_pix/order/OrderResponse.class
 com/minilojapix/mini_loja_pix/payment/PaymentRepository.class
 com/minilojapix/mini_loja_pix/product/ProductRepository.class
+com/minilojapix/mini_loja_pix/order/OrderService$OrderWithPayment.class
 com/minilojapix/mini_loja_pix/order/OrderStatus.class
 com/minilojapix/mini_loja_pix/order/OrderController.class
 com/minilojapix/mini_loja_pix/order/CreateOrderRequest.class

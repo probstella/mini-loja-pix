@@ -18,6 +18,7 @@ import org.springframework.web.server.ResponseStatusException;
 
 @Component
 public class PagsmileClient {
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(PagsmileClient.class);
 
     private static final DateTimeFormatter TIMESTAMP =
             DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
@@ -69,10 +70,12 @@ public class PagsmileClient {
                     .retrieve()
                     .body(Map.class);
         } catch (RestClientException e) {
+            log.error("Erro ao chamar a Pagsmile: {}", e.getMessage());
             throw new ResponseStatusException(HttpStatus.BAD_GATEWAY,
                     "Falha ao comunicar com o gateway de pagamento");
         }
 
+        log.info("Resposta da Pagsmile: code={}, sub_msg={}", response == null ? null : response.get("code"), response == null ? null : response.get("sub_msg"));
         if (response == null || !"10000".equals(String.valueOf(response.get("code")))) {
             throw new ResponseStatusException(HttpStatus.BAD_GATEWAY,
                     "O gateway recusou a criação do pagamento");

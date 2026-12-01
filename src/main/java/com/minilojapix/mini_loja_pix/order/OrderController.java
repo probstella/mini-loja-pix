@@ -24,7 +24,8 @@ public class OrderController {
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
     public OrderResponse create(@Valid @RequestBody CreateOrderRequest request) {
-        return OrderResponse.from(orderService.create(request));
+        OrderService.OrderWithPayment result = orderService.create(request);
+        return OrderResponse.from(result.order(), result.payment());
     }
 
     @GetMapping
@@ -34,6 +35,7 @@ public class OrderController {
 
     @GetMapping("/{id}")
     public OrderResponse get(@PathVariable Long id) {
-        return OrderResponse.from(orderService.get(id));
+        CustomerOrder order = orderService.get(id);
+        return OrderResponse.from(order, orderService.findPayment(order));
     }
 }
