@@ -94,9 +94,18 @@ O `out_trade_no` tem o formato `mlp-{id do pedido}-{sufixo aleatório}`, porque 
 
 ## Limitações e próximos passos
 
-- O webhook de confirmação de pagamento ainda não foi implementado, então o pedido permanece `PENDING` após a geração do Pix.
+- O webhook de confirmação de pagamento ainda não foi implementado, então o pedido permanece `PENDING` depois que o Pix é gerado. Enquanto a página estiver aberta, o front continua consultando o status a cada 5 segundos. A simulação de um pagamento no sandbox não foi explorada.
 - O banco H2 é em memória: os dados são perdidos quando a aplicação reinicia.
-- Não há autenticação de usuários nem deploy.
+- Não há deploy nem Docker Compose.
+- Se a criação de um novo pedido falhar, o card de pagamento do pedido anterior pode continuar visível na tela.
+- O desenvolvimento usou as credenciais de teste públicas da documentação do sandbox da Pagsmile. Para outro ambiente, basta trocar os valores no `.env`.
+
+## Limitações de segurança (assumidas por ser um desafio técnico)
+
+- **Sem autenticação:** a rota `GET /api/orders` lista os pedidos de todos os clientes. Em produção, cada cliente só veria os próprios pedidos, após login.
+- **IDs sequenciais:** quem souber o número de um pedido consegue consultá-lo, inclusive o QR code. Em produção, seriam usados identificadores aleatórios (UUID) e a checagem de que o pedido pertence a quem consulta.
+- **CPF em texto puro:** os dados ficam no H2 em memória, sem criptografia. Em produção, seria necessário criptografar ou evitar guardar o dado, e restringir o acesso.
+- **Sem limite de requisições (rate limiting):** a API não bloqueia uso abusivo.
 
 ## Uso de inteligência artificial
 
