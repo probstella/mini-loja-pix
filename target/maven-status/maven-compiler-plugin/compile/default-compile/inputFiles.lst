@@ -6,6 +6,10 @@
 /workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/order/OrderResponse.java
 /workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/order/OrderService.java
 /workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/order/OrderStatus.java
+/workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/payment/PagsmileClient.java
+/workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/payment/Payment.java
+/workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/payment/PaymentRepository.java
+/workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/payment/PixPayment.java
 /workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/product/Product.java
 /workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/product/ProductController.java
 /workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/product/ProductRepository.java
