@@ -1,4 +1,5 @@
 /workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/MiniLojaPixApplication.java
+/workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/common/ApiExceptionHandler.java
 /workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/order/CreateOrderRequest.java
 /workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/order/CustomerOrder.java
 /workspaces/mini-loja-pix/src/main/java/com/minilojapix/mini_loja_pix/order/CustomerOrderRepository.java

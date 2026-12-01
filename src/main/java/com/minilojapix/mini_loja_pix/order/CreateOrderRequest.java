@@ -8,10 +8,13 @@ import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Pattern;
 
 public record CreateOrderRequest(
-        @NotNull Long productId,
-        @Min(1) @Max(10) int quantity,
-        @NotBlank String customerName,
-        @NotBlank @Email String customerEmail,
-        @NotBlank @Pattern(regexp = "\\d{11}", message = "CPF deve ter 11 dígitos numéricos") String customerCpf
+        @NotNull(message = "Produto é obrigatório") Long productId,
+        @Min(value = 1, message = "Quantidade mínima é 1")
+        @Max(value = 10, message = "Quantidade máxima é 10") int quantity,
+        @NotBlank(message = "Nome é obrigatório") String customerName,
+        @NotBlank(message = "E-mail é obrigatório")
+        @Email(message = "E-mail inválido") String customerEmail,
+        @NotBlank(message = "CPF é obrigatório")
+        @Pattern(regexp = "\\d{11}", message = "CPF deve ter 11 dígitos numéricos") String customerCpf
 ) {
 }

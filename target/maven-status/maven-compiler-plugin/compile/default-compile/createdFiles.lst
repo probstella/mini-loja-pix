@@ -12,6 +12,7 @@ com/minilojapix/mini_loja_pix/order/CustomerOrder.class
 com/minilojapix/mini_loja_pix/payment/Payment.class
 com/minilojapix/mini_loja_pix/payment/PixPayment.class
 com/minilojapix/mini_loja_pix/product/Product.class
+com/minilojapix/mini_loja_pix/common/ApiExceptionHandler.class
 com/minilojapix/mini_loja_pix/payment/PagsmileClient.class
 com/minilojapix/mini_loja_pix/MiniLojaPixApplication.class
 com/minilojapix/mini_loja_pix/order/OrderService.class
