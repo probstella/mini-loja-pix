@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Loja Pix</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mini Loja Pix</h1>
+    <p>Compre e pague com Pix</p>
+  </header>
+  <main>
+    <section>
+      <h2>Produtos</h2>
+      <div id="products" class="grid"></div>
+    </section>
+
+    <section id="checkout" class="card hidden">
+      <h2>Finalizar compra</h2>
+      <p id="selected-product"></p>
+      <form id="order-form">
+        <label>Quantidade
+          <input id="quantity" type="number" min="1" max="10" value="1" required>
+        </label>
+        <label>Nome
+          <input id="name" type="text" autocomplete="name" required>
+        </label>
+        <label>E-mail
+          <input id="email" type="email" autocomplete="email" required>
+        </label>
+        <label>CPF (só números)
+          <input id="cpf" type="text" inputmode="numeric" maxlength="14" required>
+        </label>
+        <button id="submit-btn" type="submit">Gerar Pix</button>
+      </form>
+      <p id="form-error" class="error"></p>
+    </section>
+
+    <section id="payment" class="card hidden">
+      <h2>Pague com Pix</h2>
+      <p id="payment-status"></p>
+      <img id="qr-img" alt="QR Code do Pix">
+      <textarea id="qr-code" rows="4" readonly></textarea>
+      <button id="copy-btn" type="button">Copiar código Pix</button>
+    </section>
+
+    <section class="card">
+      <h2>Meus pedidos</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>#</th><th>Produto</th><th>Qtd</th><th>Total</th><th>Status</th><th>Data</th></tr>
+          </thead>
+          <tbody id="orders"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
