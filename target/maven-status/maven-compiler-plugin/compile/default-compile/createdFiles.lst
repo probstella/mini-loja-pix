@@ -1,5 +1,12 @@
-com/minilojapix/mini_loja_pix/product/Product.class
 com/minilojapix/mini_loja_pix/product/ProductController.class
-com/minilojapix/mini_loja_pix/MiniLojaPixApplication.class
-com/minilojapix/mini_loja_pix/product/ProductSeeder.class
+com/minilojapix/mini_loja_pix/order/OrderResponse.class
 com/minilojapix/mini_loja_pix/product/ProductRepository.class
+com/minilojapix/mini_loja_pix/order/OrderStatus.class
+com/minilojapix/mini_loja_pix/order/OrderController.class
+com/minilojapix/mini_loja_pix/order/CreateOrderRequest.class
+com/minilojapix/mini_loja_pix/product/ProductSeeder.class
+com/minilojapix/mini_loja_pix/order/CustomerOrder.class
+com/minilojapix/mini_loja_pix/product/Product.class
+com/minilojapix/mini_loja_pix/MiniLojaPixApplication.class
+com/minilojapix/mini_loja_pix/order/OrderService.class
+com/minilojapix/mini_loja_pix/order/CustomerOrderRepository.class
